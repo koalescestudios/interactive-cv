@@ -66,8 +66,8 @@ Start with [`README.md`](README.md) to understand the format.
 ## Getting Help
 
 - **Technical questions** → GitHub Discussions
-- **Governance questions** → hello@koalescestudios.com
-- **Security concerns** → Private disclosure (email hello@koalescestudios.com)
+- **Governance questions** → icv@koalescestudios.com
+- **Security concerns** → Private disclosure (email icv@koalescestudios.com)
 
 ---
 
