@@ -160,12 +160,12 @@ Inspired by:
 - **Markdown** — Simplicity and portability
 
 ## About the Creator
-Interactive CV was created by Tarzine Jackson, founder of [Koalesce Studios](https://koalescestudios.com). It is an open source project hosted and supported by Koalesce Studios.
+Interactive CV was created by [Tarzine Jackson](https://linkedin.com/in/tarzine), founder of [Koalesce Studios](https://koalescestudios.com). It is an open source project hosted and supported by Koalesce Studios.
 
 ## Contact & Discussion
-- **GitHub Issues:* koalescestudios/issues
+- **GitHub Issues:** https://github.com/koalescestudios/interactive-cv/issues
 - **Website:** interactive-cv.org
-- **Email:** hello@koalescestudios.com
+- **Email:** icv@koalescestudios.com
 
 ## How to Contribute
 We welcome all forms of contribution:
@@ -182,7 +182,7 @@ We welcome all forms of contribution:
 
 1. Read the [Contribution Guidelines](CONTRIBUTING.md) (coming soon)
 2. Watch this repository for updates
-3. Open an [issue](https://github.com/[your-username]/interactive-cv/issues) or [discussion](https://github.com/[your-username]/interactive-cv/discussions)
+3. Open an [issue](https://github.com/koalescestudios/interactive-cv/issues) or [discussion](https://github.com/koalescestudios/interactive-cv/discussions)
 
 ### Frequently Asked Questions
 See FAQ.md
