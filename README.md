@@ -76,28 +76,113 @@ An `.icv` file is a PDF with:
   "personal": {
     "name": "Jordan Chen",
     "title": "Product Designer",
-    "email": "jordan@example.com"
+    "email": "jordan@example.com",
+    "phone": "+1 555 123 4567",
+    "location": "Brooklyn, NY",
+    "website": "https://jordan.design",
+    "linkedin": "https://linkedin.com/in/jordan",
+    "github": "https://github.com/jordan"
   },
+  "summary": "Product designer with 8+ years of experience in SaaS and creative tools.",
   "experience": [
     {
+      "id": "exp_001",
       "role": "Senior Designer",
       "company": "Studio Lab",
+      "location": "New York, NY",
       "dates": "2022–Present",
-      "description": "Led design system migration.",
+      "description": "Led design system migration across 12 products.",
+      "achievements": [
+        "Reduced design debt by 40%",
+        "Launched component library used by 50+ designers"
+      ],
       "portfolio_links": [
         {
           "title": "Design System Case Study",
           "url": "https://portfolio.example/case-study",
-          "type": "case_study",
-          "print_qr": true
+          "media_type": "case_study",
+          "thumbnail_url": "https://portfolio.example/thumb.jpg",
+          "print_qr": true,
+          "qr_fallback_text": "Scan to view design system case study"
         },
         {
           "title": "Figma Prototype",
           "url": "figma://file/123",
-          "type": "figma",
-          "print_qr": true
+          "media_type": "figma",
+          "thumbnail_url": null,
+          "print_qr": true,
+          "qr_fallback_text": "Scan to open Figma prototype"
         }
       ]
     }
+  ],
+  "education": [
+    {
+      "id": "edu_001",
+      "degree": "BFA in Graphic Design",
+      "institution": "Rhode Island School of Design",
+      "location": "Providence, RI",
+      "dates": "2014–2018",
+      "portfolio_links": []
+    }
+  ],
+  "skills": [
+    "Figma",
+    "Adobe Creative Suite",
+    "Design Systems",
+    "User Research"
+  ],
+  "root_portfolio": [
+    {
+      "title": "Selected Commercial Work",
+      "url": "https://portfolio.example/commercial",
+      "media_type": "gallery",
+      "thumbnail_url": "https://portfolio.example/thumb.jpg",
+      "print_qr": true,
+      "qr_fallback_text": "Scan to view commercial portfolio"
+    }
   ]
 }
+```
+
+## Roadmap (Community-Determined)
+- **v0.1.0** — Initial spec published for feedback
+- **v0.2.0** — Reference implementation (Python/JS)
+- **v0.3.0** — Print/QR layout templates
+- **v1.0.0** — IANA MIME type registration
+- **v1.1+** — Accessibility (screen reader support)
+- **Future** — Encrypted / private portfolio links
+
+## Acknowledgments
+Inspired by:
+- **PDF (ISO 32000)** — Adobe, open-sourced to the world
+- **JSON Resume** — Community-driven CV data standard
+- **Markdown** — Simplicity and portability
+
+## About the Creator
+Interactive CV was created by Tarzine Jackson, founder of [Koalesce Studios](https://koalescestudios.com). It is an open source project hosted and supported by Koalesce Studios.
+
+## Contact & Discussion
+- **GitHub Issues:* koalescestudios/issues
+- **Website:** interactive-cv.org
+- **Email:** hello@koalescestudios.com
+
+## How to Contribute
+We welcome all forms of contribution:
+
+| Area | How to Help |
+|------|--------------|
+| Specification | Review the JSON schema. Suggest edge cases. |
+| Reference Implementation | Build an .icv reader/writer in Python, JS, or Rust. |
+| Platform Integration | Build plugins for Figma, Notion, Webflow, etc. |
+| Documentation | Improve examples, tutorials, visual diagrams. |
+| Advocacy | Share with creative communities, HR tech forums. |
+
+**Get started:**
+
+1. Read the [Contribution Guidelines](CONTRIBUTING.md) (coming soon)
+2. Watch this repository for updates
+3. Open an [issue](https://github.com/[your-username]/interactive-cv/issues) or [discussion](https://github.com/[your-username]/interactive-cv/discussions)
+
+### Frequently Asked Questions
+See FAQ.md
