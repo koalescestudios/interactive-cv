@@ -80,4 +80,4 @@ Yes. The format supports traditional text-only CVs. The "creative" positioning i
 
 ---
 
-**Still have questions?** Open an issue at `https://github.com/[your-username]/interactive-cv/issues`
+**Still have questions?** Open an issue at `https://github.com/koalescestudios/interactive-cv/issues`
