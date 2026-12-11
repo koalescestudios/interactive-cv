@@ -1,11 +1,17 @@
 # Interactive CV (.icv) — Open File Format Specification
 
 **Version:** 1.0.0
+
 **Status:** Stable. Additive revisions only within 1.x.
+
 **License:** MIT
+
 **Media type:** `application/vnd.icv` (registration pending with IANA)
+
 **Website:** interactive-cv.org (coming soon)
+
 **Repository:** [github.com/koalescestudios/interactive-cv](https://github.com/koalescestudios/interactive-cv)
+
 **Discussion:** [GitHub Discussions](https://github.com/koalescestudios/interactive-cv/discussions)
 
 ---
