@@ -271,4 +271,4 @@ See also the [FAQ](FAQ.md) and [CHANGELOG](CHANGELOG.md).
 
 Interactive CV was created by [Tarzine Jackson](https://linkedin.com/in/tarzine), founder of [Koalesce Studios](https://koalescestudios.com). It is an open source project, hosted and supported by Koalesce Studios.
 
-**Contact:** icv@koalescestudios.com
+**Contact:** hello+icv@koalescestudios.com
