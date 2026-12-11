@@ -4,7 +4,7 @@
 **Status:** Stable. Additive revisions only within 1.x.
 **License:** MIT
 **Media type:** `application/vnd.icv` (registration pending with IANA)
-**Website:** [interactive-cv.org](https://interactive-cv.org)
+**Website:** interactive-cv.org (coming soon)
 **Repository:** [github.com/koalescestudios/interactive-cv](https://github.com/koalescestudios/interactive-cv)
 **Discussion:** [GitHub Discussions](https://github.com/koalescestudios/interactive-cv/discussions)
 
