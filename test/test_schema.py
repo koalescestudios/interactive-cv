@@ -1,7 +1,7 @@
 """Conformance tests for the ICV metadata schema.
 
     pip install jsonschema
-    python tests/test_schema.py
+    python test/test_schema.py
 
 Exits non-zero if any case behaves unexpectedly, so it can be wired
 straight into CI.
